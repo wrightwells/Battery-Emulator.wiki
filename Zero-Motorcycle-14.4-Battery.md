@@ -11,40 +11,55 @@ which is accually why they give such low range for the advertised battery size.
 but when it can be used as a house battery when not being ridden , whoop whoop
 
 Rate of discharge 100AMP
+
+
 ref https://zeromanual.com/wiki/Battery/Rate_of_Charging_and_Discharging
 
 
 # Battery HV terminal
 
 Gen2/Accessory Charging Port
+
 ref https://zeromanual.com/wiki/Gen2/Accessory_Charging_Port
 
 ![](https://zeromanual.com/wiki/File:MY2016DSR_accessorychargingport_cutzipties.jpg)
 
 # Battery ODB Port
 Under the seat on the left side just behind the tank plastics, it should have a cap covering the port.
+
 ![](https://zeromanual.com/images/1/15/Obd-ii-2016.jpg)
-12v not pin not connected 
-PIN 6 High
-PIN 14 Low
+
+
+* 12v not pin not connected 
+* PIN 6 High
+* PIN 14 Low
 
 # Onboard Charge Port
-This is needed to be tapped into to keep the contactor open whenn the key is removed, it fools the main baord into thinking the on baord cahrger is active
+This is needed to be tapped into, to keep the contactor open when the key is removed, it fools the main baord into thinking the on baord cahrger is active.
+
+PIN numbers unkown but it is the GREY and RED wiring that need to be joined.
+
 ![](https://zeromanual.com/images/8/8d/Onboard-charger-rear-uncovered.jpg)
+
+Not my picture as I spliced the cable further away from the plug
+
+![](https://zeromanual.com/images/2/27/LW_ZeroChargerEnableAtHarness_2018-09-25.jpg)
+
 
 # Zero serial setting for BMS Info
 Not needed for CAN messages but allows cross refferencing of data
-Baud rate = 38400
-PIN 8 TX
-PIN 9 RX
-PIN 4 GND
 
-type help
-type stats
-type bms
 
-password = tpsreport 
-for changes
+* Baud rate = 38400
+* PIN 8 TX
+* PIN 9 RX
+* PIN 4 GND
+
+* type help
+* type stats
+* type bms
+
+* password = tpsreport for changes
 
 
 # How to compile the software for this battery type
@@ -59,3 +74,5 @@ change the
 
 Next step is then to select the inverter protocol that you intend to use. After setting this up, press compile and upload to the board!
 
+
+***
