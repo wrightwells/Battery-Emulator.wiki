@@ -35,9 +35,9 @@ Under the seat on the left side just behind the tank plastics, it should have a 
 * PIN 14 Low
 
 # Onboard Charge Port
-This is needed to be tapped into, to keep the contactor open when the key is removed, it fools the main baord into thinking the on baord cahrger is active.
+This is needed to be tapped into, to keep the contactor open when the key is removed, it fools the main board into thinking the onboard cahrger is active.
 
-PIN numbers unkown but it is the GREY and RED wiring that need to be joined.
+PIN numbers unkown but it is the GREY and RED wiring that need to be switched. 
 
 ![](https://zeromanual.com/images/8/8d/Onboard-charger-rear-uncovered.jpg)
 
