@@ -95,6 +95,7 @@ This needs to be uncommented for the software to interface correctly with this b
 change in USER_SETTINGS.h 
 * #define BATTERY_WH_MAX **10600**
 * #define BATTERY_MAX_DISCHARGE_AMP **100**
+* #define DUMMY_EVENT_ENABLED **true**  //Enable **disables** line to have a dummy event that gets logged to test the interface
 
 Make sure that the settings in the USER_SETTINGS.cpp file are correct.
 
