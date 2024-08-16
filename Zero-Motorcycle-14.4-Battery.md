@@ -1,4 +1,6 @@
 
+***
+
 # Battery specifications
 
 ![](https://www.motorcyclistonline.com/resizer/42Kie9YYFoYYHeW9gflJZ3y14yI=/1200x1091/smart/cloudfront-us-east-1.images.arcpublishing.com/octane/JHB55F6GEG46DUWKKXFQZEYP6Q.jpg)
@@ -16,6 +18,8 @@ Rate of discharge 100AMP
 ref https://zeromanual.com/wiki/Battery/Rate_of_Charging_and_Discharging
 
 
+***
+
 # Battery HV terminal
 
 Gen2/Accessory Charging Port
@@ -24,6 +28,9 @@ ref https://zeromanual.com/wiki/Gen2/Accessory_Charging_Port
 
 Anderson connector
 ![](https://zeromanual.com/wiki/File:MY2016DSR_accessorychargingport_cutzipties.jpg)
+
+
+***
 
 # Battery ODB Port
 Under the seat on the left side just behind the tank plastics, it should have a cap covering the port.
@@ -35,17 +42,22 @@ Under the seat on the left side just behind the tank plastics, it should have a 
 * PIN 6 High
 * PIN 14 Low
 
+
+***
+
 # Onboard Charge Port
-This is needed to be tapped into, to keep the contactor open when the key is removed, it fools the main board into thinking the onboard cahrger is active.
+This is needed to be tapped into, to keep the contactor open when the key is removed, it fools the main board into thinking the onboard charger is active.
 
 PIN numbers unkown but it is the GREY and RED wiring that need to be switched. 
 
 ![](https://zeromanual.com/images/8/8d/Onboard-charger-rear-uncovered.jpg)
 
-Not my picture as I spliced the cable further away from the plug
+Not my picture as I spliced the cable further away from the plug.
 
 ![](https://zeromanual.com/images/2/27/LW_ZeroChargerEnableAtHarness_2018-09-25.jpg)
 
+
+***
 
 # Zero serial setting for BMS Info
 Not needed for CAN messages but allows cross refferencing of data
@@ -57,13 +69,17 @@ Not needed for CAN messages but allows cross refferencing of data
 * PIN 4 GND
 
 
+
 * type help
 * type stats
 * type bms
 
 
-* password = tpsreport for changes
 
+ password = tpsreport for changes
+
+
+***
 
 # How to compile the software for this battery type
 Make sure that the settings in the USER_SETTINGS.h file are correct. The line:
@@ -100,6 +116,8 @@ Next step is then to select the inverter protocol that you intend to use. After 
 | Pack chemistry type     | Optional    | Battery<br>Manual configuration               | (MISSING) The chemistry leads to different values for min/max voltages (both pack and cell), etc      
 
 
+***
 
-# LINK to Pull Request with CAN Logs etc
-???????
+
+# LINK to Issue 412 with CAN Logs etc
+[Zero Motorcycle GEN2 #412](https://github.com/dalathegreat/Battery-Emulator/issues/412)
