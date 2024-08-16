@@ -31,7 +31,7 @@ Under the seat on the left side just behind the tank plastics, it should have a 
 ![](https://zeromanual.com/images/1/15/Obd-ii-2016.jpg)
 
 
-* 12v not pin not connected 
+* 12v pin not connected 
 * PIN 6 High
 * PIN 14 Low
 
@@ -56,9 +56,11 @@ Not needed for CAN messages but allows cross refferencing of data
 * PIN 9 RX
 * PIN 4 GND
 
+
 * type help
 * type stats
 * type bms
+
 
 * password = tpsreport for changes
 
