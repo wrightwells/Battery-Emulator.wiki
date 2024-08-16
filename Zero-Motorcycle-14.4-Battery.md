@@ -77,6 +77,26 @@ Next step is then to select the inverter protocol that you intend to use. After 
 
 ***
 
+# Data
+| Value                   | Type        | Source(s)                                     | Comment                                                                                                                  |
+| ----------------------- | ----------- | --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| SOC                     | Mandatory   | Battery                                       | 0x240 byte 6 is State Of Charge on dash in %  State of charge.                             |
+| DC voltage              | Mandatory   | Battery                                       | 0x0388 byte 3, 4 and 5 are Vbatt in units of mV (divide by 1000 to get Volts) Total HV battery DC voltage                                                                                              |
+| DC current              | Mandatory   | Battery                                       | HV battery DC current                                                                                                    |
+| Pack max temperature    | Mandatory   | Battery                                       | 0x0408 byte 1 is battery temp in celcius HV battery max measured temperature                                                                                      |
+| Pack min temperature    | Mandatory   | Battery                                       | No Min by CAN . HV battery min measured temperature                                                                                      |
+| Maximum pack DC voltage | Mandatory   | Battery<br>Manual configuration               | 116V. The maximum allowed HV battery pack voltage                                                                              |
+| Minimum pack DC voltage | Mandatory   | Battery<br>Manual configuration               | 95V. The minimum allowed HV battery pack voltage                                                                              |
+| Pack capacity           | Mandatory   | Battery<br>Manual configuration               | 10600. Total HV battery pack capacity in kWh or similar                                                                         |
+| Remaining pack capacity | Mandatory   | Battery<br>Manual configuration               | (MISSING). Remaining HV battery pack capacity in kWh or similar                                                                     |
+| Allowed charge power    | Recommended | Battery<br>Estimation                         | (MISSING). The maximum allowed charge power of the HV battery. Preferably taken from battery communication, but can be estimated    |
+| Allowed discharge power | Recommended | Battery<br>Estimation                         | (MISSING). The minimum allowed charge power of the HV battery. Preferably taken from battery communication, but can be estimated    |
+| SOH                     | Optional    | Battery<br>Estimation<br>Manual configuration | (MISSING). State of health. Preferably taken from battery communication, but can be estimated                                       |
+| Cell voltages           | Optional    | Battery                                       | (MISSING). Voltages of individual cells in the pack. Good for extra layers of safety and for judging the overall health of the pack |
+| Number of cells         | Optional    | Battery<br>Manual configuration               | (MISSING). (28s1p) The total number of cells in the pack. Used for tracking min/max, displaying values in the web UI properly, etc          |
+| Pack chemistry type     | Optional    | Battery<br>Manual configuration               | (MISSING) The chemistry leads to different values for min/max voltages (both pack and cell), etc      
+
+
 
 # LINK to Pull Request with CAN Logs etc
 ???????
