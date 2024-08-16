@@ -84,14 +84,23 @@ Not needed for CAN messages but allows cross refferencing of data
 ***
 
 # How to compile the software for this battery type
-Make sure that the settings in the USER_SETTINGS.h file are correct. The line:
+Make sure that the settings in the USER_SETTINGS.h file are correct.
 
-#define ZERO_14_$_BATTERY
-Needs to be uncommented for the software to interface correctly with the battery.
+* **#define ZERO_14_4_BATTERY**
 
-change the 
-#define BATTERY_WH_MAX 10600
-#define BATTERY_MAX_DISCHARGE_AMP 100
+This needs to be uncommented for the software to interface correctly with this battery type.
+
+* add **#define DEBUG_CAN** if you want to see all the CAN messages to the serial output
+
+change in USER_SETTINGS.h 
+* #define BATTERY_WH_MAX **10600**
+* #define BATTERY_MAX_DISCHARGE_AMP **100**
+
+Make sure that the settings in the USER_SETTINGS.cpp file are correct.
+
+change in USER_SETTINGS.cpp
+* volatile float CHARGER_MAX_HV = **116**;      // Max permissible output (VDC) of charger
+* volatile float CHARGER_MIN_HV = **95**;      // Min permissible output (VDC) of charger
 
 Next step is then to select the inverter protocol that you intend to use. After setting this up, press compile and upload to the board!
 
@@ -105,7 +114,7 @@ Next step is then to select the inverter protocol that you intend to use. After 
 | DC voltage              | Mandatory   | Battery                                       | 0x0388 byte 3, 4 and 5 are Vbatt in units of mV (divide by 1000 to get Volts) Total HV battery DC voltage                                                                                              |
 | DC current              | Mandatory   | Battery                                       | HV battery DC current                                                                                                    |
 | Pack max temperature    | Mandatory   | Battery                                       | 0x0408 byte 1 is battery temp in celcius HV battery max measured temperature                                                                                      |
-| Pack min temperature    | Mandatory   | Battery                                       | No Min by CAN . HV battery min measured temperature                                                                                      |
+| Pack min temperature    | Mandatory   | Battery                                       | (MISSING) . HV battery min measured temperature                                                                                      |
 | Maximum pack DC voltage | Mandatory   | Battery<br>Manual configuration               | 116V. The maximum allowed HV battery pack voltage                                                                              |
 | Minimum pack DC voltage | Mandatory   | Battery<br>Manual configuration               | 95V. The minimum allowed HV battery pack voltage                                                                              |
 | Pack capacity           | Mandatory   | Battery<br>Manual configuration               | 10600. Total HV battery pack capacity in kWh or similar                                                                         |
