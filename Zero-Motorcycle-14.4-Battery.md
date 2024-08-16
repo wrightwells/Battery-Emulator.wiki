@@ -73,7 +73,7 @@ Needs to be uncommented for the software to interface correctly with the battery
 
 change the 
 #define BATTERY_WH_MAX 10600
-
+#define BATTERY_MAX_DISCHARGE_AMP 100
 
 Next step is then to select the inverter protocol that you intend to use. After setting this up, press compile and upload to the board!
 
