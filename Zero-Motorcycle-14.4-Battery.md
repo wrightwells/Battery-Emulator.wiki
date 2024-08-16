@@ -22,6 +22,7 @@ Gen2/Accessory Charging Port
 
 ref https://zeromanual.com/wiki/Gen2/Accessory_Charging_Port
 
+Anderson connector
 ![](https://zeromanual.com/wiki/File:MY2016DSR_accessorychargingport_cutzipties.jpg)
 
 # Battery ODB Port
