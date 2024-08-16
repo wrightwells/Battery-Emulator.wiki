@@ -18,6 +18,8 @@ Rate of discharge 100AMP
 ref https://zeromanual.com/wiki/Battery/Rate_of_Charging_and_Discharging
 
 
+see [Zero Wiki](https://zeromanual.com/wiki/Battery/Monolith) for more information on the battery.
+
 ***
 
 # Battery HV terminal
@@ -112,7 +114,7 @@ Next step is then to select the inverter protocol that you intend to use. After 
 | Allowed discharge power | Recommended | Battery<br>Estimation                         | (MISSING). The minimum allowed charge power of the HV battery. Preferably taken from battery communication, but can be estimated    |
 | SOH                     | Optional    | Battery<br>Estimation<br>Manual configuration | (MISSING). State of health. Preferably taken from battery communication, but can be estimated                                       |
 | Cell voltages           | Optional    | Battery                                       | (MISSING). Voltages of individual cells in the pack. Good for extra layers of safety and for judging the overall health of the pack |
-| Number of cells         | Optional    | Battery<br>Manual configuration               | (MISSING). (28s1p) The total number of cells in the pack. Used for tracking min/max, displaying values in the web UI properly, etc          |
+| Number of cells         | Optional    | Battery<br>Manual configuration               | 112. (28s4p) The total number of cells in the pack. Used for tracking min/max, displaying values in the web UI properly, etc          |
 | Pack chemistry type     | Optional    | Battery<br>Manual configuration               | (MISSING) The chemistry leads to different values for min/max voltages (both pack and cell), etc      
 
 
