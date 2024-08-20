@@ -20,6 +20,19 @@ ref https://zeromanual.com/wiki/Battery/Rate_of_Charging_and_Discharging
 
 see [Zero Wiki](https://zeromanual.com/wiki/Battery/Monolith) for more information on the battery.
 
+
+The different packs available 
+|----------------------------|
+|2.8kWh short brick = 22Ah |
+|3.3kWh short brick = 26Ah|
+|3.6kWh short brick = 28.5Ah|
+|5.7kWh FX (2x short) = 44Ah|
+|6.5kWh long brick = 52Ah|
+|7.2kWh long brick = 57Ah|
+|9.8kWh monolith = 78Ah (comprised of 3x 3.3kWh short bricks)|
+|11.2kWh monolith = 88Ah|
+|13kWh monolith = 104Ah|
+|14.4kWh monolith = 114Ah|
 ***
 
 # Battery HV terminal
