@@ -96,6 +96,99 @@ Not needed for CAN messages but allows cross refferencing of data
  password = tpsreport for changes
 
 
+example of well used battery 22,000 miles
+|---------------------------------------------------------------------------------------------------------------------------------------------------|
+|10:37:39.319 bms                                                                    |       
+|10:37:39.351 ****************************************                               |
+|10:37:39.351 *               BMS Data               *                               |
+10:37:39.366 ****************************************
+10:37:39.382 
+10:37:39.382 *************  BMS #0  ***************
+10:37:39.382   - BMS Board Rev             :  02
+10:37:39.461   - BMS Firmware Rev          :  39 (538 banka)
+10:37:39.509   - BMS Serial Number         : *************
+10:37:39.557   - Battery Serial Number     : *************
+10:37:39.557   - CAN Rx in last second     :  146 
+10:37:39.573 
+10:37:39.573   - Pack SOC                  :  87%
+10:37:39.588   - Fuel Gauge                :  87%
+10:37:39.588   - Age of SOC Data           :  141 ms
+10:37:39.604 
+10:37:39.604   - Model Year                : 2018
+10:37:39.604   - Pack Capacity             : 114 AH
+10:37:39.620   - Pack Capacity Remaining   :  71 AH
+10:37:39.635   - Total Energy Used         : 707 KWH
+10:37:39.635   - Number Of Bricks          :   4
+10:37:39.651 
+10:37:39.651   - Pack Discharge Current    :   0 A
+10:37:39.666   - Pack Sum Voltage          :  111.175 V
+10:37:39.666   - Sag-Adj Pack Sum Voltage  :  111.193 V
+10:37:39.682   - Bank Voltages             :     1    2    3    4    5    6    7    8    9   10   11   12   13   14   15   16   17   18   19   20   21   22   23   24   25   26   27   28 
+10:37:39.729                               :  3970 3969 3970 3970 3970 3970 3971 3972 3969 3969 3970 3972 3969 3971 3971 3971 3970 3971 3970 3971 3972 3972 3971 3972 3972 3971 3971 3973 
+10:37:39.775   - Lowest Cell Voltage       :  3969 mV ( Cell 2 )
+10:37:39.791   - Highest Cell Voltage      :  3973 mV ( Cell 28 )
+10:37:39.807   - Pack Balance              :  6 mV
+10:37:39.807   - Lowest Cell mV            :  3968 mV
+10:37:39.823   - Age of Bank Voltage Data  :  373 ms
+10:37:39.839 
+10:37:39.839   - Isolation Resistance      :  2051 KOhms (0x0803) 
+10:37:39.854   - Least Isolated Cell       :  15 
+10:37:39.886   - Instant Iso Resistance    :  -27 KOhms (0xFFFFFFE5)
+10:37:39.934   - Instant Least Iso Cell    :  15
+10:37:39.950 
+10:37:39.950                               :      0     1     2     3     4     5     6     7 
+10:37:39.966   - Pack Temps                :    15C   15C   15C   16C   16C   15C   15C   16C 
+10:37:39.982   - Lowest Present Pack Temp  :  15 C
+10:37:39.997   - Max Pack Temp This Ride   :  16 C
+10:37:40.013   - Min Pack Temp This Ride   :  15 C
+10:37:40.013   - Age of BMS Temp Data      :  104 ms
+10:37:40.028 
+10:37:40.028   - Min Discharge Temp        :  -25 C
+10:37:40.044   - Max Charge Temp           :  50 C
+10:37:40.044   - Min Charge Temp           :  0 C
+10:37:40.060   - Max Charge C-Rate         :  1.0
+10:37:40.060   - Min Discharge C-Rate      :  7.5
+10:37:40.075   - Discharge Scale Value     :   255/255
+10:37:40.091 
+10:37:40.091   - Num Charge Cycles         :  172
+10:37:40.091 
+10:37:40.091   - BMS Total Bike Run Time   :  00:03:56
+10:37:40.106   - BMS Clock                 :  08/21/2024 00:32:12 ( 1724225532, 0x66C597FC )
+10:37:40.121   - Age of BMS Time Data      :  217 ms
+10:37:40.137 
+10:37:40.137   - Age of BMS Status Data    :  228 ms
+10:37:40.153   - Discrete Throttle En      :  Enabled
+10:37:40.153 
+10:37:40.153   CAN Status
+10:37:40.168   - Charger Attached          :   No
+10:37:40.168   - Batt Unbalanced           :   No
+10:37:40.184   - Batt Low                  :   No
+10:37:40.184   - Batt Full                 :   No
+10:37:40.200   - Batt Critically Low       :   No
+10:37:40.215   - Batt Temp High            :   No
+10:37:40.215   - Batt Temp Critically High :   No
+10:37:40.232   - Batt Temp Low             :   No
+10:37:40.247   - Contactor Closed          :  Yes
+10:37:40.247   - Isolation Fault           :   No
+10:37:40.263   - BMS Internal Fault        :   No
+10:37:40.263   - Cell Too High For Charge  :   No
+10:37:40.278   - Cell Too Low For Charge   :   No
+10:37:40.293   - Charge Halt               :   No
+10:37:40.293   - BMS Internal Disable      :   No
+10:37:40.312   - Long term Storage active :   No
+10:37:40.312 
+10:37:40.324   CAN Commands
+10:37:40.324   - Close Contactor           :   No
+10:37:40.324   - Connect Module            :  Yes
+10:37:40.340   - Key On                    :  Yes
+10:37:40.356   - Charger Connected         :   No
+10:37:40.356   - Expected Charger Current  :  N/A
+10:37:40.371   - Time Since Cmds Last Sent : 1045 ms
+10:37:40.387 
+10:37:40.387 
+10:37:40.387 ZERO MBB> 
+
+
 ***
 
 # How to compile the software for this battery type
