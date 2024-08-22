@@ -13,7 +13,7 @@ enable the line:
 
 //**#define LogToSD** //Enable this line to have the TEST_FAKE_BATTERY battery used option above to write the CAN mesages to the onboard SD card.
 
-And if you want a SavvyCAN file format add the lins
+And if you want a SavvyCAN file format add the line:
 
 **//define LogSavvySAN**
 
