@@ -13,6 +13,10 @@ enable the line:
 
 //**#define LogToSD** //Enable this line to have the TEST_FAKE_BATTERY battery used option above to write the CAN mesages to the onboard SD card.
 
+And if you want a SavvyCAN file format add the lins
+
+**//define LogSavvySAN**
+
 With an SD card inserted and the Lilygo and powered either via the ODB port or via a battery bank using the USB C port, the CAN messages will be stored in the root directory in a file called TEST_FAKE_BATTERY.txt
 
 
