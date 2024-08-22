@@ -17,7 +17,9 @@ And if you want a SavvyCAN file format add the line:
 
 **//define LogSavvySAN**
 
-With an SD card inserted and the Lilygo and powered either via the ODB port or via a battery bank using the USB C port, the CAN messages will be stored in the root directory in a file called TEST_FAKE_BATTERY.txt
+With an SD card inserted in the Lilygo and powered, either via the ODB port 12v or via a battery bank using the USB C port, the CAN messages will be stored in the root directory in a file called TEST_FAKE_BATTERY.txt
+
+each boot will increment the filename if necessary.
 
 
 ***
